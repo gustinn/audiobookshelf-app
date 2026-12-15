@@ -36,8 +36,8 @@ android {
     applicationId "com.audiobookshelf.app.downloadpatch"
     minSdkVersion rootProject.ext.minSdkVersion
     targetSdkVersion rootProject.ext.targetSdkVersion
-    versionCode 122
-    versionName "0.14.2-beta.downloadpatch.1"
+    versionCode 123
+    versionName "0.14.2-beta.downloadpatch.2"
     testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     manifestPlaceholders = [
       "appAuthRedirectScheme": "com.audiobookshelf.app.downloadpatch"
